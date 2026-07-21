@@ -1,0 +1,1 @@
+console.log("Berber sitesi çalışıyor!");

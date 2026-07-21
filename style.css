@@ -578,3 +578,18 @@ button:hover {
     transition: 0.3s;
 
 }
+.scissors {
+
+    font-size: 35px;
+    color: #d4af37;
+    filter: grayscale(1);
+
+}
+
+.logo-icon img {
+
+    width:40px;
+    height:40px;
+    object-fit:contain;
+
+}
